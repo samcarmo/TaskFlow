@@ -1,0 +1,29 @@
+algoritmo "AdicionarTarefa"
+
+var
+   nomeTarefa, listaTarefas: caractere
+
+inicio
+   listaTarefas <- ""
+
+   escreval("Lista de tarefas")
+
+   repita
+      escreva("Item (S para sair): ")
+      leia(nomeTarefa)
+
+      se maiusc(nomeTarefa) = "S" entao
+         escreval("Finalizando...")
+      senao
+         se nomeTarefa <> "" entao
+            listaTarefas <- listaTarefas + nomeTarefa + "; "
+            escreval("Item adicionado com sucesso!")
+            escreval("Lista: ", listaTarefas)
+         senao
+            escreval("O nome não pode ficar vazio.")
+         fimse
+      fimse
+
+   ate maiusc(nomeTarefa) = "S"
+
+fimalgoritmo

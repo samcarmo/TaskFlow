@@ -1,0 +1,45 @@
+algoritmo "ConcluirTarefa"
+
+var
+   tarefa1, tarefa2: caractere
+   concluida1, concluida2: logico
+   numeroTarefa: inteiro
+
+inicio
+   tarefa1 <- "Criar repositório"
+   tarefa2 <- "Criar fluxograma"
+
+   concluida1 <- falso
+   concluida2 <- falso
+
+   escreval("Lista de tarefas")
+   escreval("1 - ", tarefa1)
+   escreval("2 - ", tarefa2)
+
+   escreva("Numero do item concluido: ")
+   leia(numeroTarefa)
+
+   se numeroTarefa = 1 entao
+      concluida1 <- verdadeiro
+      escreval("Item concluido com sucesso!")
+   senao
+      se numeroTarefa = 2 entao
+         concluida2 <- verdadeiro
+         escreval("Item concluido com sucesso!")
+      senao
+         escreval("Item nao encontrado.")
+      fimse
+   fimse
+
+   escreval("")
+   escreval("Tarefas pendentes:")
+
+   se nao concluida1 entao
+      escreval("1 - ", tarefa1)
+   fimse
+
+   se nao concluida2 entao
+      escreval("2 - ", tarefa2)
+   fimse
+
+fimalgoritmo
