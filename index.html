@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="TaskFlow é uma aplicação web para criação, consulta, edição e gestão de tarefas.">
+        <title>TaskFlow - Gestão de Tarefas</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Gestão de Tarefas</p>
+
+            <nav aria-label="Navegação principal">
+                <a href="#addTask">Nova Tarefa</a>
+                <a href="#showTasks">Lista de Tarefas</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <section id="addTask">
+                <h2>Nova Tarefa</h2>
+                <form action="#" method="post" class="form" id="taskForm">
+
+                    <label for="taskTitle">Título da tarefa:</label>
+                    <input type="text" name="taskTitle" id="taskTitle" placeholder="Título da tarefa" required>
+
+                    <label for="taskDescription">Descrição da tarefa:</label>
+                    <textarea name="taskDescription" id="taskDescription" placeholder="Descrição da tarefa" required></textarea>
+
+                    <label for="endDate">Data limite:</label>
+                    <input type="date" name="endDate" id="endDate" required>
+
+                    <label for="priority">Prioridade:</label>
+                    <select name="priority" id="priority" required>
+                        <option value="" disabled selected>Selecione a prioridade</option>
+                        <option value="baixa">Baixa</option>
+                        <option value="media">Média</option>
+                        <option value="alta">Alta</option>
+                    </select>
+
+                    <button type="submit">Adicionar tarefa</button>
+                </form>
+            </section>
+
+            <section id="showTasks">
+                <h2>Lista de Tarefas</h2>
+                <div class="tableContainer">
+                    <table>
+                        <caption>Tarefas registadas</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Título</th>
+                                <th scope="col">Descrição</th>
+                                <th scope="col">Data limite</th>
+                                <th scope="col">Prioridade</th>
+                                <th scope="col">Estado</th>
+                                <th scope="col">Concluída</th>
+                                <th scope="col">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="taskTableBody">
+                            <tr>
+                                <th scope="row">Estudar HTML</th>
+                                <td>Rever a estrutura básica e os principais elementos.</td>
+                                <td><time datetime="2026-12-15">15/12/2026</time></td>
+                                <td>Alta</td>
+                                <td>Concluída</td>
+                                <td>
+                                    <input type="checkbox" name="completed" id="task1" value="true" checked
+                                        aria-label="Marcar Estudar HTML como concluída">
+                                </td>
+                                <td>
+                                    <button type="button" class="editButton" aria-label="Editar Estudar HTML">Editar</button>
+                                    <button type="button" class="deleteButton" aria-label="Eliminar Estudar HTML">Eliminar</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Rever os apontamentos</th>
+                                <td>Consolidar os conteúdos do Módulo 2</td>
+                                <td><time datetime="2026-12-18">18/12/2026</time></td>
+                                <td>Média</td>
+                                <td>Pendente</td>
+                                <td>
+                                    <input type="checkbox" name="completed" id="task2" value="true"
+                                        aria-label="Marcar Rever os apontamentos como concluída">
+                                </td>
+                                <td>
+                                    <button type="button" class="editButton"
+                                        aria-label="Editar Rever os apontamentos">Editar</button>
+                                    <button type="button" class="deleteButton"
+                                        aria-label="Eliminar Rever os apontamentos">Eliminar</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Preparar o projeto</th>
+                                <td>Definir a estrutura do HTML do TaskFlow 2</td>
+                                <td><time datetime="2026-12-22">22/12/2026</time></td>
+                                <td>Alta</td>
+                                <td>Pendente</td>
+                                <td>
+                                    <input type="checkbox" name="completed" id="task3" value="true"
+                                        aria-label="Marcar Preparar o projeto como concluída">
+                                </td>
+                                <td>
+                                    <button type="button" class="editButton" aria-label="Editar Preparar o projeto">Editar</button>
+                                    <button type="button" class="deleteButton"
+                                        aria-label="Eliminar Preparar o projeto">Eliminar</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>TaskFlow - Projeto Integrador Fullstack</p>
+            <p>Desenvolvido por Samuel Carmo</p>
+        </footer>
+
+    </body>
+</html>
